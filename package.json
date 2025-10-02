@@ -2,6 +2,7 @@
   "name": "echo-play",
   "version": "0.1.0",
   "private": true,
+  "proxy": "https://ai.play.tv2.no",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
